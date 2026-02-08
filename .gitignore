@@ -1,0 +1,41 @@
+# Haskell
+.stack-work/
+*.hi
+*.o
+*.exe
+*.dyn_hi
+*.dyn_o
+dist-newstyle/
+
+# SML
+*.cm/
+.smlnj/
+*.x86-linux
+*.x86-win32
+
+# Racket
+compiled/
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Haskell
+.stack-work/
+dist/
+dist-newstyle/
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+
+# Editors
+*.swp
+*.swo
+.DS_Store
